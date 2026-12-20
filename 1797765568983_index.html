@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أكاديمية مطر</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+// الألوان: عدّلها هنا لتطابق شعارك
+tailwind.config={theme:{extend:{colors:{navy:'#1E3A8A',gold:'#F5A50B',sky:'#29A9E8',soft:'#F4F7FC'},fontFamily:{sans:['Cairo','sans-serif']}}}}
+</script>
+<style>
+section[id],footer{scroll-margin-top:7rem}
+.ph{background:linear-gradient(140deg,#1E3A8A,#29A9E8)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body class="font-sans bg-white text-slate-700">
+
+<header class="sticky top-0 z-20 bg-white shadow-sm">
+ <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+  <a href="#home" class="flex items-center gap-3">
+   <img src="logo.png" alt="شعار الأكاديمية" class="h-12 w-12 object-contain">
+   <span><b class="name block text-navy text-base sm:text-xl">أكاديمية مطر التعليمية</b><small class="hidden sm:block">بناء الأجيال بالتعليم والابتكار</small></span>
+  </a>
+  <div class="flex items-center gap-4">
+   <a href="https://wa.me/249916819736" dir="ltr" class="hidden md:block font-semibold">+249 91 681 9736</a>
+   <a href="#contact" class="bg-gold text-white font-bold rounded-lg px-4 py-2 whitespace-nowrap">سجّل الآن</a>
+  </div>
+ </div>
+ <nav class="border-t">
+  <div class="max-w-6xl mx-auto px-4 flex gap-6 overflow-x-auto whitespace-nowrap text-sm font-semibold [&>a]:py-3 [&>a:hover]:text-navy">
+   <a href="#home">الرئيسية</a><a href="#stages">المراحل الدراسية</a><a href="#why">لماذا مدرستنا</a><a href="#stats">بالأرقام</a><a href="#news">الأنشطة والأخبار</a><a href="#contact">التسجيل والتواصل</a>
+  </div>
+ </nav>
+</header>
+
+<main>
+<section id="home" class="bg-soft">
+ <div class="max-w-6xl mx-auto px-4 py-12 grid md:grid-cols-2 gap-10 items-center">
+  <div>
+   <p class="inline-block bg-amber-100 rounded-full px-4 py-1 text-sm mb-4">✓ القبول والتسجيل مفتوح للعام الدراسي الجديد</p>
+   <h1 class="text-4xl lg:text-6xl font-extrabold text-navy leading-snug">نُعدّ جيل المستقبل <span class="block text-gold">بالعلم والإبداع</span></h1>
+   <p class="mt-4 text-lg max-w-md">بيئة تعليمية ملهمة تُعدّ طلابها للتفوق الأكاديمي، من المرحلة المتوسطة حتى الجامعة.</p>
+   <div class="mt-6 flex flex-wrap gap-3 font-bold">
+    <a href="#contact" class="bg-gold text-white rounded-lg px-6 py-3">التسجيل والقبول</a>
+    <a href="#stages" class="border-2 border-navy text-navy rounded-lg px-6 py-3">المراحل الدراسية</a>
+   </div>
+   <p class="mt-6 flex flex-wrap gap-5 text-sm border-t pt-4"><span>⭐ مناهج متميزة</span><span>👥 كادر تعليمي مؤهل</span><span>🔬 تعلّم تطبيقي</span></p>
+  </div>
+  <div class="ph rounded-3xl aspect-[4/5] sm:aspect-[4/3] md:aspect-[4/5] overflow-hidden shadow-xl"><img src="logo.png" alt="أكاديمية مطر التعليمية" class="w-full h-full object-contain bg-white p-2"></div>
+ </div>
+</section>
+
+<section id="stages" class="py-16 px-4 max-w-6xl mx-auto text-center">
+ <h2 class="text-3xl font-extrabold text-navy">المراحل الدراسية</h2>
+ <p class="mt-2 mb-8">رحلة تعليمية متدرجة نحو الجامعة والمستقبل</p>
+ <div id="stageCards" class="grid grid-cols-2 lg:grid-cols-4 gap-4"></div>
+</section>
+
+<section id="why" class="bg-soft py-16 px-4 text-center">
+ <h2 class="text-3xl font-extrabold text-navy">لماذا مدرستنا؟</h2>
+ <p class="mt-2 mb-8">مزايا تهم أولياء الأمور والطلاب</p>
+ <div id="whyCards" class="max-w-6xl mx-auto grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+</section>
+
+<section id="stats" class="bg-navy text-white py-12 px-4">
+ <!-- ضع أرقامك الحقيقية بدل الشرطة -->
+ <div class="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center [&_b]:block [&_b]:text-4xl [&_b]:text-gold">
+  <div><b>—</b>طالب وطالبة</div>
+  <div><b>—</b>معلم ومعلمة</div>
+  <div><b>—</b>نسبة النجاح</div>
+  <div><b>—</b>نشاط وفعالية</div>
+ </div>
+</section>
+
+<section id="news" class="py-16 px-4 max-w-6xl mx-auto">
+ <h2 class="text-3xl font-extrabold text-navy">أخبار وأنشطة المدرسة</h2>
+ <p class="mt-2 mb-8">تابعوا فعاليات وإنجازات مجتمعنا المدرسي</p>
+ <div id="newsCards" class="grid md:grid-cols-3 gap-5"></div>
+</section>
+
+<section id="contact" class="bg-soft py-16 px-4">
+ <form id="form" class="max-w-xl mx-auto bg-white rounded-2xl shadow p-6 grid gap-3 [&_input]:border [&_select]:border [&_input]:rounded-lg [&_select]:rounded-lg [&_input]:p-3 [&_select]:p-3 [&_select]:bg-white">
+  <h2 class="text-2xl font-extrabold text-navy">التسجيل والقبول</h2>
+  <p>املأ البيانات ثم أرسل الطلب من واتساب.</p>
+  <input id="student" required placeholder="اسم الطالب" aria-label="اسم الطالب">
+  <input id="phone" type="tel" required placeholder="رقم ولي الأمر" aria-label="رقم ولي الأمر">
+  <select id="stage" aria-label="المرحلة"><option>المرحلة المتوسطة</option><option>المرحلة الثانوية</option><option>التأهيل للجامعة</option><option>المرحلة الجامعية</option></select>
+  <button class="bg-green-600 text-white font-bold rounded-lg p-3">إرسال عبر واتساب</button>
+ </form>
+</section>
+</main>
+
+<footer class="bg-navy text-blue-100">
+ <div class="max-w-6xl mx-auto px-4 py-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+  <div><img src="logo.png" alt="شعار الأكاديمية" class="h-16 bg-white rounded-xl p-1 mb-3"><b class="name text-white">أكاديمية مطر التعليمية</b><p>شريككم في بناء مستقبل أبنائكم.</p></div>
+  <div class="flex flex-col gap-2"><b class="text-white">روابط سريعة</b><a href="#stages">المراحل الدراسية</a><a href="#why">لماذا مدرستنا</a><a href="#news">الأخبار</a><a href="#contact">التسجيل</a></div>
+  <div class="flex flex-col gap-2"><b class="text-white">اتصل بنا</b><a href="mailto:tahirsam7@gmail.com">tahirsam7@gmail.com</a><a href="https://wa.me/249916819736">واتساب: <bdi dir="ltr">+249916819736</bdi></a><span>السودان</span></div>
+  <div><b class="text-white">موقعنا على الخريطة</b><!-- استبدل q=Sudan بعنوان المدرسة أو إحداثياتها -->
+   <iframe title="خريطة الموقع" class="w-full h-36 rounded-xl mt-2" loading="lazy" src="https://maps.google.com/maps?q=Sudan&z=5&output=embed"></iframe></div>
+ </div>
+ <p class="text-center text-sm border-t border-white/20 py-4">جميع الحقوق محفوظة © <span class="name">أكاديمية مطر</span> 2026</p>
+</footer>
+
+<script>
+const $=id=>document.getElementById(id);
+$('stageCards').innerHTML=[
+ ['📘','المرحلة المتوسطة','بناء أساس علمي متين وتنمية التفكير','bg-sky'],
+ ['🔬','المرحلة الثانوية','تأهيل أكاديمي متميز للشهادة والمستقبل','bg-navy'],
+ ['🧭','التأهيل للجامعة','إرشاد لاختيار التخصص والاستعداد له','bg-gold'],
+ ['🎓','المرحلة الجامعية','تعليم يربط المعرفة بسوق العمل','bg-blue-600']
+].map(([i,t,d,c])=>`<article class="rounded-2xl shadow-md overflow-hidden pb-6 bg-white"><div class="${c} h-16"></div><div class="-mt-9 mx-auto w-20 h-20 rounded-full bg-soft grid place-items-center text-4xl">${i}</div><h3 class="font-bold text-slate-900 mt-3">${t}</h3><p class="text-sm px-3 mt-2">${d}</p></article>`).join('');
+$('whyCards').innerHTML=[
+ ['💻','تعليم تقني متكامل','دمج التقنية الحديثة والتعليم التفاعلي'],
+ ['🏅','كادر تعليمي متميز','معلمون ذوو خبرة وكفاءة'],
+ ['🛡️','بيئة آمنة ورعاية','اهتمام بسلامة الطالب النفسية والجسدية'],
+ ['🌐','برامج أكاديمية قوية','مناهج تفتح آفاق المستقبل'],
+ ['🎨','أنشطة إبداعية ورياضية','برامج فنية ورياضية ومسابقات'],
+ ['💬','تواصل مستمر','متابعة دائمة مع أولياء الأمور']
+].map(([i,t,d])=>`<article class="bg-white rounded-2xl shadow p-6"><div class="mx-auto w-14 h-14 rounded-xl bg-blue-100 grid place-items-center text-3xl">${i}</div><h3 class="font-bold text-slate-900 mt-3">${t}</h3><p class="text-sm mt-1">${d}</p></article>`).join('');
+// أخبار تجريبية: استبدلها بأخبارك وصورك
+$('newsCards').innerHTML=[
+ ['news1.jpg','إنجازات','مشاركة طلابنا في مسابقة علمية'],
+ ['news2.jpg','أنشطة رياضية','اليوم الرياضي السنوي'],
+ ['news3.jpg','فعاليات','معرض العلوم ومشاريع الطلاب']
+].map(([s,c,t])=>`<article class="rounded-2xl shadow-md overflow-hidden"><div class="ph h-44"><img src="${s}" alt="${t}" class="w-full h-full object-cover" onerror="this.remove()"></div><div class="p-4"><span class="text-xs bg-amber-100 rounded-full px-3 py-1">${c}</span><h3 class="font-bold text-slate-900 mt-3">${t}</h3></div></article>`).join('');
+$('form').onsubmit=e=>{
+ e.preventDefault();
+ const msg=`طلب تسجيل\nالطالب: ${$('student').value}\nالهاتف: ${$('phone').value}\nالمرحلة: ${$('stage').value}`;
+ location.href='https://wa.me/249916819736?text='+encodeURIComponent(msg);
+};
+</script>
+</body>
+</html>
